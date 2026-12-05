@@ -11,8 +11,8 @@ Rob Fergus. *Intriguing properties of neural networks.* ICLR 2014. [arXiv:1312.6
 
 | File | What it is |
 |---|---|
-| [Intriguing_Properties_lecture3.pdf](Intriguing_Properties_lecture3.pdf) | The presentation: the paper's two parts (what single neurons mean; adversarial examples) and my demo |
-| [Intriguing_Properties_lecture3.pptx](Intriguing_Properties_lecture3.pptx) | The same presentation as an editable PowerPoint file |
+| [Intriguing_Properties_lecture.pdf](Intriguing_Properties_lecture.pdf) | The presentation: the paper's two parts (what single neurons mean; adversarial examples) and my demo |
+| [Intriguing_Properties_lecture.pptx](Intriguing_Properties_lecture.pptx) | The same presentation as an editable PowerPoint file |
 | [adversarial_alexnet.py](adversarial_alexnet.py) | The attack from section 4.1 of the paper, on pretrained AlexNet |
 | [adversarial_alexnet_colab.ipynb](adversarial_alexnet_colab.ipynb) | The same script as a Google Colab notebook (GPU), with the outputs of the matchbox run (notes in Hebrew) |
 | `WhatsApp Image … .jpeg` | My input photos: a water bottle and a matchbox |
